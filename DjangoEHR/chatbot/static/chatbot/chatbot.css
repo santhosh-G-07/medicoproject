@@ -1,0 +1,74 @@
+#chat-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 500px; /* 👈 increased */
+    height: 750px; /* 👈 increased */
+    background: #fff;
+    border-radius: 15px; /* 👈 a little softer */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2); /* 👈 deeper shadow */
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    z-index: 9999; /* 👈 stays on top */
+}
+
+#chat-header {
+    background: #4CAF50;
+    color: #fff;
+    padding: 12px;
+    font-size: 18px; /* 👈 slightly bigger */
+    font-weight: bold;
+    text-align: center;
+}
+
+#chat-messages {
+    flex: 1;
+    padding: 15px; /* 👈 more breathing room */
+    overflow-y: auto;
+    font-size: 14px;
+}
+
+#chat-input {
+    display: flex;
+    border-top: 1px solid #ccc;
+}
+
+#chat-input input {
+    flex: 1;
+    border: none;
+    padding: 12px;
+    font-size: 14px;
+    outline: none;
+}
+
+#chat-input button {
+    background: #4CAF50;
+    border: none;
+    color: #fff;
+    padding: 0 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#chat-input button:hover {
+    background: #45a049; /* 👈 little hover effect */
+}
+
+#chatbot-icon {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background: #4CAF50;
+    color: #fff;
+    font-size: 30px;
+    line-height: 60px;
+    text-align: center;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 9999;
+}
